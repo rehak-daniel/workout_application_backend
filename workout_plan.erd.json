@@ -130,8 +130,8 @@
           "03hb29m1i1c25kklk7rhxfyx0"
         ],
         "ui": {
-          "x": 1318,
-          "y": 50
+          "x": 1189,
+          "y": 105
         }
       },
       "03hb29m1i1c25kklk7sv06tj0": {
@@ -142,8 +142,8 @@
           "03hb29m1i1c25kklk7xn5g1j6"
         ],
         "ui": {
-          "x": 1318,
-          "y": 256
+          "x": 225,
+          "y": 155
         }
       },
       "03hb29m1i1c25kklk7z7rzeax": {
@@ -706,7 +706,7 @@
         "tableId": "03hb29m1ic6ghxjn46kvdzeix",
         "name": "set_type",
         "dataType": "set_type_enum",
-        "default": "'working'",
+        "default": "'workset'",
         "options": 8
       },
       "03hb29m1ic6ghxjn46xvmsxni": {
