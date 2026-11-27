@@ -6,7 +6,7 @@ import java.io.Serializable;
 import jakarta.persistence.Column;
 import workout.app.exercisemap.exercise.model.domain.Exercise;
 import workout.app.musclegroup.model.domain.MuscleGroup;
-import workout.app.shared.MuscleRole;
+import workout.app.shared.enums.MuscleRole;
 
 @Getter 
 @Setter

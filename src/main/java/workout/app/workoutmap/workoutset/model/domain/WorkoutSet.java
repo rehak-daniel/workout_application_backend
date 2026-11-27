@@ -3,8 +3,8 @@ package workout.app.workoutmap.workoutset.model.domain;
 import jakarta.persistence.*;
 import lombok.*;
 import workout.app.exercisemap.exercise.model.domain.Exercise;
-import workout.app.shared.SetSide;
-import workout.app.shared.SetType;
+import workout.app.shared.enums.SetSide;
+import workout.app.shared.enums.SetType;
 import workout.app.workoutmap.workoutsession.model.domain.WorkoutSession;
 
 import java.math.BigDecimal;

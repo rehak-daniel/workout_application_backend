@@ -13,14 +13,18 @@ public class EndpointPath {
 
     public static class Equipment {
 
+        public static final String GETALL = BASE_PATH + "equipments";
     }
 
     public static class MuscleGroup {
         
+        public static final String GETALL = BASE_PATH + "muscles";
     }
 
     public static class Exercise {
-        
+        public static final String GETALL = BASE_PATH + "/exercises";
+        public static final String BY_ID = GETALL + "/{id}";
+        public static final String ALTERNATIVES = BY_ID + "/alternatives";
     }
 
     public static class WorkoutPlan {

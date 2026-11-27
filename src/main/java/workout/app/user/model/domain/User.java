@@ -2,7 +2,7 @@ package workout.app.user.model.domain;
 
 import jakarta.persistence.*;
 import lombok.*;
-import workout.app.shared.UnitSystem;
+import workout.app.shared.enums.UnitSystem;
 import java.time.Instant;
 
 
