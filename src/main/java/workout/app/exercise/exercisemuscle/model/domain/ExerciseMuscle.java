@@ -4,8 +4,7 @@ import jakarta.persistence.*;
 import lombok.*;
 import java.io.Serializable;
 import jakarta.persistence.Column;
-
-import workout.app.exercise.model.domain.Exercise;
+import workout.app.exercise.exercise.model.domain.Exercise;
 import workout.app.exercise.musclegroup.model.domain.MuscleGroup;
 import workout.app.shared.MuscleRole;
 

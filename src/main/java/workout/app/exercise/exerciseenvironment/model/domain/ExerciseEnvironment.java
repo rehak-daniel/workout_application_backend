@@ -3,7 +3,8 @@ package workout.app.exercise.exerciseenvironment.model.domain;
 import jakarta.persistence.*;
 import lombok.*;
 import java.io.Serializable;
-import workout.app.exercise.model.domain.Exercise;
+
+import workout.app.exercise.exercise.model.domain.Exercise;
 import workout.app.shared.WorkoutEnvironment;
 
 @Getter 
@@ -22,9 +23,6 @@ public class ExerciseEnvironment {
     @MapsId ("exerciseId")
     @JoinColumn(name = "exercise_id", nullable = false, foreignKey = @ForeignKey(name = "fk_exercise_environment_exercise"))
     private Exercise exercise;
-
-    @Column (name = "equipment", length = 80)
-    private String equipment;
 
 
     @Embeddable 

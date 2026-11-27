@@ -2,8 +2,9 @@ package workout.app.exercise.exercisealternative.model.domain;
 
 import jakarta.persistence.*;
 import lombok.*;
+import workout.app.exercise.exercise.model.domain.Exercise;
+
 import java.io.Serializable;
-import workout.app.exercise.model.domain.Exercise;
 
 @Getter 
 @Setter

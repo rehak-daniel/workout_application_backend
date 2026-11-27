@@ -1,4 +1,4 @@
-package workout.app.exercise.model.domain;
+package workout.app.exercise.exercise.model.domain;
 
 import workout.app.user.model.domain.User;
 import lombok.*;
@@ -8,6 +8,7 @@ import java.util.Set;
 import java.time.Instant;
 import workout.app.exercise.exercisemuscle.model.domain.ExerciseMuscle;
 import workout.app.exercise.exerciseenvironment.model.domain.ExerciseEnvironment;
+import workout.app.equipment.model.domain.Equipment;
 import workout.app.exercise.exercisealternative.model.domain.ExerciseAlternative;
 
 @Getter
@@ -31,6 +32,20 @@ public class Exercise {
 
     @Column (name = "is_custom", nullable = false)
     private Boolean custom = false;
+
+    @ManyToMany
+    @JoinTable(
+        name = "exercise_equipment",
+        joinColumns = @JoinColumn(
+         name = "exercise_id",
+         foreignKey = @ForeignKey(name = "fk_exercise_equipment_exercise")
+     ),
+     inverseJoinColumns = @JoinColumn(
+         name = "equipment_id",
+         foreignKey = @ForeignKey(name = "fk_exercise_equipment_equipment")
+        )
+    )
+    private Set<Equipment> equipments = new HashSet<>();
 
     @Column (name = "is_unilateral", nullable = false)
     private Boolean unilateral = false;

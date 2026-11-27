@@ -1,0 +1,1164 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03hbakgujc2pex6tze4dz524l",
+      "03hbakgujmwuzq735u5489zty",
+      "03hbakgujmwuzq735ueir2uju",
+      "03hbakgujsfc8nko91rl54crs",
+      "03hbakgujsfc8nko91wbk5hfr",
+      "03hbakgujsfc8nko926gl8wyx",
+      "03hbakgujxumzrags5s0lijz5",
+      "03hbakgujxumzrags61rzyx5g",
+      "03hbakgujxumzrags6a32k03z",
+      "03hbakguk3g5k8ozc2cg58aak",
+      "03hbakguk3g5k8ozc2rr134fb",
+      "03hbakguk8rxzhrqmkqj8k1z3",
+      "03hbakguk8rxzhrqml67e2a8x"
+    ],
+    "relationshipIds": [
+      "03hbakguke9xj2ommxlxxrdmu",
+      "03hbakguke9xj2ommxnw5cytb",
+      "03hbakguke9xj2ommxpch3uwf",
+      "03hbakguke9xj2ommxro0n2q9",
+      "03hbakguke9xj2ommxteamvp6",
+      "03hbakguke9xj2ommxv7750ka",
+      "03hbakguke9xj2ommxw8oagsh",
+      "03hbakguke9xj2ommxyj0njxv",
+      "03hbakguke9xj2ommy0nprt3z",
+      "03hbakguke9xj2ommy2aac3p2",
+      "03hbakguke9xj2ommy4kbhjbm",
+      "03hbakguke9xj2ommy7mm2uw0",
+      "03hbakgukjqbe9w3ens7wxsbz",
+      "03hbakgukjqbe9w3enuguff99",
+      "03hbakgukjqbe9w3envvgcbeh",
+      "03hbakgukjqbe9w3enwzejzz2",
+      "03hbakgukjqbe9w3enz8xhaqe",
+      "03hbakgukjqbe9w3eo1481srg"
+    ],
+    "indexIds": [
+      "03hbakgukjqbe9w3eo4p4i7wy",
+      "03hbakgukjqbe9w3eo9ga7x7m",
+      "03hbakgukjqbe9w3eogfxu9co",
+      "03hbakgukjqbe9w3eojej7kbf"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "03hbakgujc2pex6tze4dz524l": {
+        "id": "03hbakgujc2pex6tze4dz524l",
+        "name": "equipment",
+        "columnIds": [
+          "03hbakgujhhbdnbf51n2gjpck",
+          "03hbakgujhhbdnbf51pbtj5ko",
+          "03hbakgujmwuzq735u3ye1761"
+        ],
+        "ui": {
+          "x": 88,
+          "y": 420.5
+        }
+      },
+      "03hbakgujmwuzq735u5489zty": {
+        "id": "03hbakgujmwuzq735u5489zty",
+        "name": "exercise_alternatives",
+        "columnIds": [
+          "03hbakgujmwuzq735u7x9rkio",
+          "03hbakgujmwuzq735u921xyt8",
+          "03hbakgujmwuzq735uat2orqy"
+        ],
+        "ui": {
+          "x": 1424,
+          "y": 50
+        }
+      },
+      "03hbakgujmwuzq735ueir2uju": {
+        "id": "03hbakgujmwuzq735ueir2uju",
+        "name": "exercise_environments",
+        "columnIds": [
+          "03hbakgujmwuzq735ufmozb8g",
+          "03hbakgujmwuzq735ugyy7s06"
+        ],
+        "ui": {
+          "x": 1424,
+          "y": 390
+        }
+      },
+      "03hbakgujsfc8nko91rl54crs": {
+        "id": "03hbakgujsfc8nko91rl54crs",
+        "name": "exercise_equipment",
+        "columnIds": [
+          "03hbakgujsfc8nko91tmzedrp",
+          "03hbakgujsfc8nko91ulvmqtg"
+        ],
+        "ui": {
+          "x": 1424,
+          "y": 232
+        }
+      },
+      "03hbakgujsfc8nko91wbk5hfr": {
+        "id": "03hbakgujsfc8nko91wbk5hfr",
+        "name": "exercise_muscles",
+        "columnIds": [
+          "03hbakgujsfc8nko91y02pzg4",
+          "03hbakgujsfc8nko920zpytsx",
+          "03hbakgujsfc8nko921o1gb07",
+          "03hbakgujsfc8nko924gz9cuj"
+        ],
+        "ui": {
+          "x": 1424,
+          "y": 548
+        }
+      },
+      "03hbakgujsfc8nko926gl8wyx": {
+        "id": "03hbakgujsfc8nko926gl8wyx",
+        "name": "exercises",
+        "columnIds": [
+          "03hbakgujsfc8nko927nvrrv7",
+          "03hbakgujxumzrags5gccvedf",
+          "03hbakgujxumzrags5j6sbl78",
+          "03hbakgujxumzrags5l4rjt4o",
+          "03hbakgujxumzrags5nhflcju",
+          "03hbakgujxumzrags5ntc41lc",
+          "03hbakgujxumzrags5rdnke4b"
+        ],
+        "ui": {
+          "x": 718,
+          "y": 348.5
+        }
+      },
+      "03hbakgujxumzrags5s0lijz5": {
+        "id": "03hbakgujxumzrags5s0lijz5",
+        "name": "muscle_groups",
+        "columnIds": [
+          "03hbakgujxumzrags5ug5w8ig",
+          "03hbakgujxumzrags5wm0c2oq",
+          "03hbakgujxumzrags5yc46jk1",
+          "03hbakgujxumzrags61ffovoy"
+        ],
+        "ui": {
+          "x": 786,
+          "y": 626.5
+        }
+      },
+      "03hbakgujxumzrags61rzyx5g": {
+        "id": "03hbakgujxumzrags61rzyx5g",
+        "name": "user_equipment",
+        "columnIds": [
+          "03hbakgujxumzrags64832ts3",
+          "03hbakgujxumzrags67ffbl54",
+          "03hbakgujxumzrags67k1o5vk"
+        ],
+        "ui": {
+          "x": 718,
+          "y": 166.5
+        }
+      },
+      "03hbakgujxumzrags6a32k03z": {
+        "id": "03hbakgujxumzrags6a32k03z",
+        "name": "users",
+        "columnIds": [
+          "03hbakgujxumzrags6bnfmofr",
+          "03hbakgujxumzrags6dx68fzf",
+          "03hbakguk3g5k8ozc22suimcq",
+          "03hbakguk3g5k8ozc253ehpne",
+          "03hbakguk3g5k8ozc261gdt1w",
+          "03hbakguk3g5k8ozc28mr4oni",
+          "03hbakguk3g5k8ozc2avc9vhv"
+        ],
+        "ui": {
+          "x": 50,
+          "y": 602.5
+        }
+      },
+      "03hbakguk3g5k8ozc2cg58aak": {
+        "id": "03hbakguk3g5k8ozc2cg58aak",
+        "name": "workout_plan_exercises",
+        "columnIds": [
+          "03hbakguk3g5k8ozc2enwt4e7",
+          "03hbakguk3g5k8ozc2gsmloqv",
+          "03hbakguk3g5k8ozc2hsy4gvx",
+          "03hbakguk3g5k8ozc2k0iepq3",
+          "03hbakguk3g5k8ozc2m0y31cy",
+          "03hbakguk3g5k8ozc2oajqq7o",
+          "03hbakguk3g5k8ozc2q70zck1"
+        ],
+        "ui": {
+          "x": 1424,
+          "y": 695
+        }
+      },
+      "03hbakguk3g5k8ozc2rr134fb": {
+        "id": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "workout_plans",
+        "columnIds": [
+          "03hbakguk3g5k8ozc2ticwm4k",
+          "03hbakguk3g5k8ozc2w38e0zi",
+          "03hbakguk3g5k8ozc2yoopy39",
+          "03hbakguk3g5k8ozc30f927ob",
+          "03hbakguk3g5k8ozc32406z2f",
+          "03hbakguk3g5k8ozc34ntmd4i",
+          "03hbakguk3g5k8ozc35ea22v7",
+          "03hbakguk3g5k8ozc37bsaodh"
+        ],
+        "ui": {
+          "x": 740,
+          "y": 832.5
+        }
+      },
+      "03hbakguk8rxzhrqmkqj8k1z3": {
+        "id": "03hbakguk8rxzhrqmkqj8k1z3",
+        "name": "workout_sessions",
+        "columnIds": [
+          "03hbakguk8rxzhrqmkssbqghq",
+          "03hbakguk8rxzhrqmkuqalowt",
+          "03hbakguk8rxzhrqmkwt6kfr7",
+          "03hbakguk8rxzhrqmkz6bm87s",
+          "03hbakguk8rxzhrqml13cbrxi",
+          "03hbakguk8rxzhrqml237wjso",
+          "03hbakguk8rxzhrqml4lipzsq"
+        ],
+        "ui": {
+          "x": 1424,
+          "y": 973
+        }
+      },
+      "03hbakguk8rxzhrqml67e2a8x": {
+        "id": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "workout_sets",
+        "columnIds": [
+          "03hbakguk8rxzhrqml8osovip",
+          "03hbakguk8rxzhrqml9vn18os",
+          "03hbakguk8rxzhrqmlbkrope2",
+          "03hbakguk8rxzhrqmleqo3nkd",
+          "03hbakguk8rxzhrqmlg4t9hft",
+          "03hbakguk8rxzhrqmlhwboo6b",
+          "03hbakguk8rxzhrqmll1ztomk",
+          "03hbakguk8rxzhrqmllxelwtj",
+          "03hbakguk8rxzhrqmlngiwm9w",
+          "03hbakguk8rxzhrqmlqp46b0s",
+          "03hbakguk8rxzhrqmlt3x3e5x",
+          "03hbakguk8rxzhrqmlub3oo06"
+        ],
+        "ui": {
+          "x": 2097,
+          "y": 451.5
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03hbakgujhhbdnbf51n2gjpck": {
+        "id": "03hbakgujhhbdnbf51n2gjpck",
+        "tableId": "03hbakgujc2pex6tze4dz524l",
+        "name": "id",
+        "dataType": "bigint",
+        "options": 11
+      },
+      "03hbakgujhhbdnbf51pbtj5ko": {
+        "id": "03hbakgujhhbdnbf51pbtj5ko",
+        "tableId": "03hbakgujc2pex6tze4dz524l",
+        "name": "code",
+        "dataType": "character varying(50)",
+        "options": 12
+      },
+      "03hbakgujmwuzq735u3ye1761": {
+        "id": "03hbakgujmwuzq735u3ye1761",
+        "tableId": "03hbakgujc2pex6tze4dz524l",
+        "name": "name",
+        "dataType": "character varying(100)",
+        "options": 12
+      },
+      "03hbakgujmwuzq735u7x9rkio": {
+        "id": "03hbakgujmwuzq735u7x9rkio",
+        "tableId": "03hbakgujmwuzq735u5489zty",
+        "name": "match_score",
+        "dataType": "integer",
+        "options": 8
+      },
+      "03hbakgujmwuzq735u921xyt8": {
+        "id": "03hbakgujmwuzq735u921xyt8",
+        "tableId": "03hbakgujmwuzq735u5489zty",
+        "name": "alternative_exercise_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujmwuzq735uat2orqy": {
+        "id": "03hbakgujmwuzq735uat2orqy",
+        "tableId": "03hbakgujmwuzq735u5489zty",
+        "name": "exercise_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujmwuzq735ufmozb8g": {
+        "id": "03hbakgujmwuzq735ufmozb8g",
+        "tableId": "03hbakgujmwuzq735ueir2uju",
+        "name": "environment",
+        "dataType": "character varying(30)",
+        "options": 10
+      },
+      "03hbakgujmwuzq735ugyy7s06": {
+        "id": "03hbakgujmwuzq735ugyy7s06",
+        "tableId": "03hbakgujmwuzq735ueir2uju",
+        "name": "exercise_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujsfc8nko91tmzedrp": {
+        "id": "03hbakgujsfc8nko91tmzedrp",
+        "tableId": "03hbakgujsfc8nko91rl54crs",
+        "name": "exercise_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujsfc8nko91ulvmqtg": {
+        "id": "03hbakgujsfc8nko91ulvmqtg",
+        "tableId": "03hbakgujsfc8nko91rl54crs",
+        "name": "equipment_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujsfc8nko91y02pzg4": {
+        "id": "03hbakgujsfc8nko91y02pzg4",
+        "tableId": "03hbakgujsfc8nko91wbk5hfr",
+        "name": "contribution_pct",
+        "dataType": "integer",
+        "options": 8
+      },
+      "03hbakgujsfc8nko920zpytsx": {
+        "id": "03hbakgujsfc8nko920zpytsx",
+        "tableId": "03hbakgujsfc8nko91wbk5hfr",
+        "name": "muscle_role",
+        "dataType": "character varying(20)",
+        "options": 8
+      },
+      "03hbakgujsfc8nko921o1gb07": {
+        "id": "03hbakgujsfc8nko921o1gb07",
+        "tableId": "03hbakgujsfc8nko91wbk5hfr",
+        "name": "exercise_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujsfc8nko924gz9cuj": {
+        "id": "03hbakgujsfc8nko924gz9cuj",
+        "tableId": "03hbakgujsfc8nko91wbk5hfr",
+        "name": "muscle_group_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujsfc8nko927nvrrv7": {
+        "id": "03hbakgujsfc8nko927nvrrv7",
+        "tableId": "03hbakgujsfc8nko926gl8wyx",
+        "name": "id",
+        "dataType": "bigint",
+        "options": 11
+      },
+      "03hbakgujxumzrags5gccvedf": {
+        "id": "03hbakgujxumzrags5gccvedf",
+        "tableId": "03hbakgujsfc8nko926gl8wyx",
+        "name": "created_at",
+        "dataType": "timestamp(6) with time zone",
+        "options": 8
+      },
+      "03hbakgujxumzrags5j6sbl78": {
+        "id": "03hbakgujxumzrags5j6sbl78",
+        "tableId": "03hbakgujsfc8nko926gl8wyx",
+        "name": "is_custom",
+        "dataType": "boolean",
+        "options": 8
+      },
+      "03hbakgujxumzrags5l4rjt4o": {
+        "id": "03hbakgujxumzrags5l4rjt4o",
+        "tableId": "03hbakgujsfc8nko926gl8wyx",
+        "name": "description",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hbakgujxumzrags5nhflcju": {
+        "id": "03hbakgujxumzrags5nhflcju",
+        "tableId": "03hbakgujsfc8nko926gl8wyx",
+        "name": "name",
+        "dataType": "character varying(150)",
+        "options": 8
+      },
+      "03hbakgujxumzrags5ntc41lc": {
+        "id": "03hbakgujxumzrags5ntc41lc",
+        "tableId": "03hbakgujsfc8nko926gl8wyx",
+        "name": "is_unilateral",
+        "dataType": "boolean",
+        "options": 8
+      },
+      "03hbakgujxumzrags5rdnke4b": {
+        "id": "03hbakgujxumzrags5rdnke4b",
+        "tableId": "03hbakgujsfc8nko926gl8wyx",
+        "name": "created_by_user_id",
+        "dataType": "bigint",
+        "options": 0
+      },
+      "03hbakgujxumzrags5ug5w8ig": {
+        "id": "03hbakgujxumzrags5ug5w8ig",
+        "tableId": "03hbakgujxumzrags5s0lijz5",
+        "name": "id",
+        "dataType": "bigint",
+        "options": 11
+      },
+      "03hbakgujxumzrags5wm0c2oq": {
+        "id": "03hbakgujxumzrags5wm0c2oq",
+        "tableId": "03hbakgujxumzrags5s0lijz5",
+        "name": "body_region",
+        "dataType": "character varying(50)",
+        "options": 8
+      },
+      "03hbakgujxumzrags5yc46jk1": {
+        "id": "03hbakgujxumzrags5yc46jk1",
+        "tableId": "03hbakgujxumzrags5s0lijz5",
+        "name": "code",
+        "dataType": "character varying(50)",
+        "options": 12
+      },
+      "03hbakgujxumzrags61ffovoy": {
+        "id": "03hbakgujxumzrags61ffovoy",
+        "tableId": "03hbakgujxumzrags5s0lijz5",
+        "name": "name",
+        "dataType": "character varying(100)",
+        "options": 12
+      },
+      "03hbakgujxumzrags64832ts3": {
+        "id": "03hbakgujxumzrags64832ts3",
+        "tableId": "03hbakgujxumzrags61rzyx5g",
+        "name": "environment",
+        "dataType": "character varying(30)",
+        "options": 10
+      },
+      "03hbakgujxumzrags67ffbl54": {
+        "id": "03hbakgujxumzrags67ffbl54",
+        "tableId": "03hbakgujxumzrags61rzyx5g",
+        "name": "equipment_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujxumzrags67k1o5vk": {
+        "id": "03hbakgujxumzrags67k1o5vk",
+        "tableId": "03hbakgujxumzrags61rzyx5g",
+        "name": "user_id",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hbakgujxumzrags6bnfmofr": {
+        "id": "03hbakgujxumzrags6bnfmofr",
+        "tableId": "03hbakgujxumzrags6a32k03z",
+        "name": "id",
+        "dataType": "bigint",
+        "options": 11
+      },
+      "03hbakgujxumzrags6dx68fzf": {
+        "id": "03hbakgujxumzrags6dx68fzf",
+        "tableId": "03hbakgujxumzrags6a32k03z",
+        "name": "created_at",
+        "dataType": "timestamp(6) with time zone",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc22suimcq": {
+        "id": "03hbakguk3g5k8ozc22suimcq",
+        "tableId": "03hbakgujxumzrags6a32k03z",
+        "name": "email",
+        "dataType": "character varying(150)",
+        "options": 12
+      },
+      "03hbakguk3g5k8ozc253ehpne": {
+        "id": "03hbakguk3g5k8ozc253ehpne",
+        "tableId": "03hbakgujxumzrags6a32k03z",
+        "name": "password",
+        "dataType": "character varying(255)",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc261gdt1w": {
+        "id": "03hbakguk3g5k8ozc261gdt1w",
+        "tableId": "03hbakgujxumzrags6a32k03z",
+        "name": "unit_system",
+        "dataType": "character varying(20)",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc28mr4oni": {
+        "id": "03hbakguk3g5k8ozc28mr4oni",
+        "tableId": "03hbakgujxumzrags6a32k03z",
+        "name": "updated_at",
+        "dataType": "timestamp(6) with time zone",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc2avc9vhv": {
+        "id": "03hbakguk3g5k8ozc2avc9vhv",
+        "tableId": "03hbakgujxumzrags6a32k03z",
+        "name": "username",
+        "dataType": "character varying(60)",
+        "options": 12
+      },
+      "03hbakguk3g5k8ozc2enwt4e7": {
+        "id": "03hbakguk3g5k8ozc2enwt4e7",
+        "tableId": "03hbakguk3g5k8ozc2cg58aak",
+        "name": "id",
+        "dataType": "bigint",
+        "options": 11
+      },
+      "03hbakguk3g5k8ozc2gsmloqv": {
+        "id": "03hbakguk3g5k8ozc2gsmloqv",
+        "tableId": "03hbakguk3g5k8ozc2cg58aak",
+        "name": "rest_seconds",
+        "dataType": "integer",
+        "options": 0
+      },
+      "03hbakguk3g5k8ozc2hsy4gvx": {
+        "id": "03hbakguk3g5k8ozc2hsy4gvx",
+        "tableId": "03hbakguk3g5k8ozc2cg58aak",
+        "name": "sort_order",
+        "dataType": "integer",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc2k0iepq3": {
+        "id": "03hbakguk3g5k8ozc2k0iepq3",
+        "tableId": "03hbakguk3g5k8ozc2cg58aak",
+        "name": "target_reps",
+        "dataType": "integer",
+        "options": 0
+      },
+      "03hbakguk3g5k8ozc2m0y31cy": {
+        "id": "03hbakguk3g5k8ozc2m0y31cy",
+        "tableId": "03hbakguk3g5k8ozc2cg58aak",
+        "name": "target_sets",
+        "dataType": "integer",
+        "options": 0
+      },
+      "03hbakguk3g5k8ozc2oajqq7o": {
+        "id": "03hbakguk3g5k8ozc2oajqq7o",
+        "tableId": "03hbakguk3g5k8ozc2cg58aak",
+        "name": "exercise_id",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc2q70zck1": {
+        "id": "03hbakguk3g5k8ozc2q70zck1",
+        "tableId": "03hbakguk3g5k8ozc2cg58aak",
+        "name": "workout_plan_id",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc2ticwm4k": {
+        "id": "03hbakguk3g5k8ozc2ticwm4k",
+        "tableId": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "id",
+        "dataType": "bigint",
+        "options": 11
+      },
+      "03hbakguk3g5k8ozc2w38e0zi": {
+        "id": "03hbakguk3g5k8ozc2w38e0zi",
+        "tableId": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "created_at",
+        "dataType": "timestamp(6) with time zone",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc2yoopy39": {
+        "id": "03hbakguk3g5k8ozc2yoopy39",
+        "tableId": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "description",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hbakguk3g5k8ozc30f927ob": {
+        "id": "03hbakguk3g5k8ozc30f927ob",
+        "tableId": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "environment",
+        "dataType": "character varying(30)",
+        "options": 0
+      },
+      "03hbakguk3g5k8ozc32406z2f": {
+        "id": "03hbakguk3g5k8ozc32406z2f",
+        "tableId": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "name",
+        "dataType": "character varying(150)",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc34ntmd4i": {
+        "id": "03hbakguk3g5k8ozc34ntmd4i",
+        "tableId": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "is_template",
+        "dataType": "boolean",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc35ea22v7": {
+        "id": "03hbakguk3g5k8ozc35ea22v7",
+        "tableId": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "updated_at",
+        "dataType": "timestamp(6) with time zone",
+        "options": 8
+      },
+      "03hbakguk3g5k8ozc37bsaodh": {
+        "id": "03hbakguk3g5k8ozc37bsaodh",
+        "tableId": "03hbakguk3g5k8ozc2rr134fb",
+        "name": "user_id",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqmkssbqghq": {
+        "id": "03hbakguk8rxzhrqmkssbqghq",
+        "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+        "name": "id",
+        "dataType": "bigint",
+        "options": 11
+      },
+      "03hbakguk8rxzhrqmkuqalowt": {
+        "id": "03hbakguk8rxzhrqmkuqalowt",
+        "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+        "name": "completed_at",
+        "dataType": "timestamp(6) with time zone",
+        "options": 0
+      },
+      "03hbakguk8rxzhrqmkwt6kfr7": {
+        "id": "03hbakguk8rxzhrqmkwt6kfr7",
+        "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+        "name": "environment",
+        "dataType": "character varying(30)",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqmkz6bm87s": {
+        "id": "03hbakguk8rxzhrqmkz6bm87s",
+        "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+        "name": "notes",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hbakguk8rxzhrqml13cbrxi": {
+        "id": "03hbakguk8rxzhrqml13cbrxi",
+        "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+        "name": "started_at",
+        "dataType": "timestamp(6) with time zone",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqml237wjso": {
+        "id": "03hbakguk8rxzhrqml237wjso",
+        "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+        "name": "user_id",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqml4lipzsq": {
+        "id": "03hbakguk8rxzhrqml4lipzsq",
+        "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+        "name": "workout_plan_id",
+        "dataType": "bigint",
+        "options": 0
+      },
+      "03hbakguk8rxzhrqml8osovip": {
+        "id": "03hbakguk8rxzhrqml8osovip",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "id",
+        "dataType": "bigint",
+        "options": 11
+      },
+      "03hbakguk8rxzhrqml9vn18os": {
+        "id": "03hbakguk8rxzhrqml9vn18os",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "completed_at",
+        "dataType": "timestamp(6) with time zone",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqmlbkrope2": {
+        "id": "03hbakguk8rxzhrqmlbkrope2",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "duration_seconds",
+        "dataType": "integer",
+        "options": 0
+      },
+      "03hbakguk8rxzhrqmleqo3nkd": {
+        "id": "03hbakguk8rxzhrqmleqo3nkd",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "reps",
+        "dataType": "integer",
+        "options": 0
+      },
+      "03hbakguk8rxzhrqmlg4t9hft": {
+        "id": "03hbakguk8rxzhrqmlg4t9hft",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "rpe",
+        "dataType": "numeric(3,1)",
+        "options": 0
+      },
+      "03hbakguk8rxzhrqmlhwboo6b": {
+        "id": "03hbakguk8rxzhrqmlhwboo6b",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "set_number",
+        "dataType": "integer",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqmll1ztomk": {
+        "id": "03hbakguk8rxzhrqmll1ztomk",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "set_type",
+        "dataType": "character varying(20)",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqmllxelwtj": {
+        "id": "03hbakguk8rxzhrqmllxelwtj",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "side",
+        "dataType": "character varying(10)",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqmlngiwm9w": {
+        "id": "03hbakguk8rxzhrqmlngiwm9w",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "weight_kg",
+        "dataType": "numeric(6,2)",
+        "options": 0
+      },
+      "03hbakguk8rxzhrqmlqp46b0s": {
+        "id": "03hbakguk8rxzhrqmlqp46b0s",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "exercise_id",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hbakguk8rxzhrqmlt3x3e5x": {
+        "id": "03hbakguk8rxzhrqmlt3x3e5x",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "replaced_from_exercises_id",
+        "dataType": "bigint",
+        "options": 0
+      },
+      "03hbakguk8rxzhrqmlub3oo06": {
+        "id": "03hbakguk8rxzhrqmlub3oo06",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "name": "workout_session_id",
+        "dataType": "bigint",
+        "options": 8
+      }
+    },
+    "relationshipEntities": {
+      "03hbakguke9xj2ommxlxxrdmu": {
+        "id": "03hbakguke9xj2ommxlxxrdmu",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujsfc8nko927nvrrv7"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujmwuzq735u5489zty",
+          "columnIds": [
+            "03hbakgujmwuzq735uat2orqy"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommxnw5cytb": {
+        "id": "03hbakguke9xj2ommxnw5cytb",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujsfc8nko927nvrrv7"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujmwuzq735u5489zty",
+          "columnIds": [
+            "03hbakgujmwuzq735u921xyt8"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommxpch3uwf": {
+        "id": "03hbakguke9xj2ommxpch3uwf",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujsfc8nko927nvrrv7"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujmwuzq735ueir2uju",
+          "columnIds": [
+            "03hbakgujmwuzq735ugyy7s06"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommxro0n2q9": {
+        "id": "03hbakguke9xj2ommxro0n2q9",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujc2pex6tze4dz524l",
+          "columnIds": [
+            "03hbakgujhhbdnbf51n2gjpck"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujsfc8nko91rl54crs",
+          "columnIds": [
+            "03hbakgujsfc8nko91ulvmqtg"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommxteamvp6": {
+        "id": "03hbakguke9xj2ommxteamvp6",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujsfc8nko927nvrrv7"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujsfc8nko91rl54crs",
+          "columnIds": [
+            "03hbakgujsfc8nko91tmzedrp"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommxv7750ka": {
+        "id": "03hbakguke9xj2ommxv7750ka",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujsfc8nko927nvrrv7"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujsfc8nko91wbk5hfr",
+          "columnIds": [
+            "03hbakgujsfc8nko921o1gb07"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommxw8oagsh": {
+        "id": "03hbakguke9xj2ommxw8oagsh",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujxumzrags5s0lijz5",
+          "columnIds": [
+            "03hbakgujxumzrags5ug5w8ig"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujsfc8nko91wbk5hfr",
+          "columnIds": [
+            "03hbakgujsfc8nko924gz9cuj"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommxyj0njxv": {
+        "id": "03hbakguke9xj2ommxyj0njxv",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujxumzrags6a32k03z",
+          "columnIds": [
+            "03hbakgujxumzrags6bnfmofr"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujxumzrags5rdnke4b"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommy0nprt3z": {
+        "id": "03hbakguke9xj2ommy0nprt3z",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujc2pex6tze4dz524l",
+          "columnIds": [
+            "03hbakgujhhbdnbf51n2gjpck"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujxumzrags61rzyx5g",
+          "columnIds": [
+            "03hbakgujxumzrags67ffbl54"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommy2aac3p2": {
+        "id": "03hbakguke9xj2ommy2aac3p2",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujxumzrags6a32k03z",
+          "columnIds": [
+            "03hbakgujxumzrags6bnfmofr"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakgujxumzrags61rzyx5g",
+          "columnIds": [
+            "03hbakgujxumzrags67k1o5vk"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommy4kbhjbm": {
+        "id": "03hbakguke9xj2ommy4kbhjbm",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujsfc8nko927nvrrv7"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakguk3g5k8ozc2cg58aak",
+          "columnIds": [
+            "03hbakguk3g5k8ozc2oajqq7o"
+          ]
+        }
+      },
+      "03hbakguke9xj2ommy7mm2uw0": {
+        "id": "03hbakguke9xj2ommy7mm2uw0",
+        "relationshipType": 4,
+        "onDelete": 4,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakguk3g5k8ozc2rr134fb",
+          "columnIds": [
+            "03hbakguk3g5k8ozc2ticwm4k"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakguk3g5k8ozc2cg58aak",
+          "columnIds": [
+            "03hbakguk3g5k8ozc2q70zck1"
+          ]
+        }
+      },
+      "03hbakgukjqbe9w3ens7wxsbz": {
+        "id": "03hbakgukjqbe9w3ens7wxsbz",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujxumzrags6a32k03z",
+          "columnIds": [
+            "03hbakgujxumzrags6bnfmofr"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakguk3g5k8ozc2rr134fb",
+          "columnIds": [
+            "03hbakguk3g5k8ozc37bsaodh"
+          ]
+        }
+      },
+      "03hbakgukjqbe9w3enuguff99": {
+        "id": "03hbakgukjqbe9w3enuguff99",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakguk3g5k8ozc2rr134fb",
+          "columnIds": [
+            "03hbakguk3g5k8ozc2ticwm4k"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+          "columnIds": [
+            "03hbakguk8rxzhrqml4lipzsq"
+          ]
+        }
+      },
+      "03hbakgukjqbe9w3envvgcbeh": {
+        "id": "03hbakgukjqbe9w3envvgcbeh",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujxumzrags6a32k03z",
+          "columnIds": [
+            "03hbakgujxumzrags6bnfmofr"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+          "columnIds": [
+            "03hbakguk8rxzhrqml237wjso"
+          ]
+        }
+      },
+      "03hbakgukjqbe9w3enwzejzz2": {
+        "id": "03hbakgukjqbe9w3enwzejzz2",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujsfc8nko927nvrrv7"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakguk8rxzhrqml67e2a8x",
+          "columnIds": [
+            "03hbakguk8rxzhrqmlqp46b0s"
+          ]
+        }
+      },
+      "03hbakgukjqbe9w3enz8xhaqe": {
+        "id": "03hbakgukjqbe9w3enz8xhaqe",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakgujsfc8nko926gl8wyx",
+          "columnIds": [
+            "03hbakgujsfc8nko927nvrrv7"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakguk8rxzhrqml67e2a8x",
+          "columnIds": [
+            "03hbakguk8rxzhrqmlt3x3e5x"
+          ]
+        }
+      },
+      "03hbakgukjqbe9w3eo1481srg": {
+        "id": "03hbakgukjqbe9w3eo1481srg",
+        "relationshipType": 4,
+        "onDelete": 4,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+          "columnIds": [
+            "03hbakguk8rxzhrqmkssbqghq"
+          ]
+        },
+        "end": {
+          "tableId": "03hbakguk8rxzhrqml67e2a8x",
+          "columnIds": [
+            "03hbakguk8rxzhrqmlub3oo06"
+          ]
+        }
+      }
+    },
+    "indexEntities": {
+      "03hbakgukjqbe9w3eo4p4i7wy": {
+        "id": "03hbakgukjqbe9w3eo4p4i7wy",
+        "name": "uk_workout_plan_exercises_plan_sort",
+        "tableId": "03hbakguk3g5k8ozc2cg58aak",
+        "indexColumnIds": [
+          "03hbakgukjqbe9w3eo62zwqxu",
+          "03hbakgukjqbe9w3eo8mhhj31"
+        ],
+        "unique": true
+      },
+      "03hbakgukjqbe9w3eo9ga7x7m": {
+        "id": "03hbakgukjqbe9w3eo9ga7x7m",
+        "name": "idx_workout_sessios_user_started_at",
+        "tableId": "03hbakguk8rxzhrqmkqj8k1z3",
+        "indexColumnIds": [
+          "03hbakgukjqbe9w3eocic40ju",
+          "03hbakgukjqbe9w3eoejz7os1"
+        ],
+        "unique": false
+      },
+      "03hbakgukjqbe9w3eogfxu9co": {
+        "id": "03hbakgukjqbe9w3eogfxu9co",
+        "name": "idx_workout_sets_exercise_id",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "indexColumnIds": [
+          "03hbakgukjqbe9w3eoi8lhry9"
+        ],
+        "unique": false
+      },
+      "03hbakgukjqbe9w3eojej7kbf": {
+        "id": "03hbakgukjqbe9w3eojej7kbf",
+        "name": "idx_workout_sets_session_id",
+        "tableId": "03hbakguk8rxzhrqml67e2a8x",
+        "indexColumnIds": [
+          "03hbakgukjqbe9w3eom0dajr5"
+        ],
+        "unique": false
+      }
+    },
+    "indexColumnEntities": {
+      "03hbakgukjqbe9w3eo62zwqxu": {
+        "id": "03hbakgukjqbe9w3eo62zwqxu",
+        "indexId": "03hbakgukjqbe9w3eo4p4i7wy",
+        "columnId": "03hbakguk3g5k8ozc2q70zck1",
+        "orderType": 1
+      },
+      "03hbakgukjqbe9w3eo8mhhj31": {
+        "id": "03hbakgukjqbe9w3eo8mhhj31",
+        "indexId": "03hbakgukjqbe9w3eo4p4i7wy",
+        "columnId": "03hbakguk3g5k8ozc2hsy4gvx",
+        "orderType": 1
+      },
+      "03hbakgukjqbe9w3eocic40ju": {
+        "id": "03hbakgukjqbe9w3eocic40ju",
+        "indexId": "03hbakgukjqbe9w3eo9ga7x7m",
+        "columnId": "03hbakguk8rxzhrqml237wjso",
+        "orderType": 1
+      },
+      "03hbakgukjqbe9w3eoejz7os1": {
+        "id": "03hbakgukjqbe9w3eoejz7os1",
+        "indexId": "03hbakgukjqbe9w3eo9ga7x7m",
+        "columnId": "03hbakguk8rxzhrqml13cbrxi",
+        "orderType": 1
+      },
+      "03hbakgukjqbe9w3eoi8lhry9": {
+        "id": "03hbakgukjqbe9w3eoi8lhry9",
+        "indexId": "03hbakgukjqbe9w3eogfxu9co",
+        "columnId": "03hbakguk8rxzhrqmlqp46b0s",
+        "orderType": 1
+      },
+      "03hbakgukjqbe9w3eom0dajr5": {
+        "id": "03hbakgukjqbe9w3eom0dajr5",
+        "indexId": "03hbakgukjqbe9w3eojej7kbf",
+        "columnId": "03hbakguk8rxzhrqmlub3oo06",
+        "orderType": 1
+      }
+    }
+  }
+}
