@@ -20,7 +20,7 @@ public class MuscleGroupController {
 
     private final MuscleGroupService muscleGroupService;
 
-    @GetMapping(EndpointPath.MuscleGroup.GETALL)
+    @GetMapping(EndpointPath.MuscleGroup.BASE)
     public ResponseEntity<List<GetAllMuscleGroupDto>> getAll(@RequestParam(required = false) String bodyRegion) {
         return ResponseEntity.ok(muscleGroupService.getAllMuscleGroups(bodyRegion));
     }

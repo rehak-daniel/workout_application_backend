@@ -15,7 +15,7 @@ import workout.app.exercisemap.exercisemuscle.model.domain.ExerciseMuscle;
 @Getter
 @Setter
 @AllArgsConstructor
-@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@NoArgsConstructor
 
 @Entity 
 @Table (name = "exercises")

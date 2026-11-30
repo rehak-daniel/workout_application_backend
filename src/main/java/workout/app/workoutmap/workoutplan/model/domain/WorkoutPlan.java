@@ -2,14 +2,13 @@ package workout.app.workoutmap.workoutplan.model.domain;
 
 import jakarta.persistence.*;
 import lombok.*;
+import workout.app.shared.enums.WorkoutEnvironment;
 import workout.app.user.model.domain.User;
 import workout.app.workoutmap.workoutplanexercise.model.domain.WorkoutPlanExercise;
 
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;
-
-import workout.app.shared.WorkoutEnvironment;
 
 @Getter 
 @Setter 

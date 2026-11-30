@@ -2,7 +2,7 @@ package workout.app.workoutmap.workoutsession.model.domain;
 
 import jakarta.persistence.*;
 import lombok.*;
-import workout.app.shared.WorkoutEnvironment;
+import workout.app.shared.enums.WorkoutEnvironment;
 import workout.app.user.model.domain.User;
 import workout.app.workoutmap.workoutplan.model.domain.WorkoutPlan;
 import workout.app.workoutmap.workoutset.model.domain.WorkoutSet;

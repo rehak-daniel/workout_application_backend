@@ -4,7 +4,7 @@ import lombok.*;
 import java.io.Serializable;
 
 import workout.app.equipment.model.domain.Equipment;
-import workout.app.shared.WorkoutEnvironment;
+import workout.app.shared.enums.WorkoutEnvironment;
 
 @Getter 
 @Setter 

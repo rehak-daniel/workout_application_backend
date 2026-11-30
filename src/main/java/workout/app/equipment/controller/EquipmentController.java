@@ -18,7 +18,7 @@ public class EquipmentController {
 
     private final EquipmentService equipmentService;
     
-    @GetMapping(EndpointPath.Equipment.GETALL)
+    @GetMapping(EndpointPath.Equipment.BASE)
     public ResponseEntity<List<GetAllEquipmentDto>> getAll() {
         return ResponseEntity.ok(equipmentService.getAllEquipment());
     }
