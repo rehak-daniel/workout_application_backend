@@ -13,7 +13,7 @@ import java.util.List;
 @Getter 
 @Setter 
 @AllArgsConstructor 
-@NoArgsConstructor(access = AccessLevel.PROTECTED) 
+@NoArgsConstructor
 
 @Entity 
 @Table(name = "workout_plans")

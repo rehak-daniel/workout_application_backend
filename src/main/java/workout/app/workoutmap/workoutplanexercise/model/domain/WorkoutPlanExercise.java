@@ -11,7 +11,7 @@ import workout.app.workoutmap.workoutplan.model.domain.WorkoutPlan;
 @Getter 
 @Setter 
 @AllArgsConstructor 
-@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@NoArgsConstructor
 
 @Entity
 @Table(name = "workout_plan_exercises", 

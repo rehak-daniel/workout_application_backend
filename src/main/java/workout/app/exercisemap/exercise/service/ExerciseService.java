@@ -42,7 +42,7 @@ public class ExerciseService {
             Long muscleGroupId
     ) {
         List<Exercise> exercises = exerciseRepository.findAll();
-        List<ExerciseResponseDto> result = new ArrayList<>();
+        List<ExerciseResponseDto> exerciseResponseDtoList = new ArrayList<>();
 
         for (Exercise exercise : exercises) {
             if (exercise == null) {
@@ -58,14 +58,14 @@ public class ExerciseService {
                 continue;
             }
 
-            result.add(mapExerciseEntityToDto(exercise));
+            exerciseResponseDtoList.add(mapExerciseEntityToDto(exercise));
         }
 
-        return result;
+        return exerciseResponseDtoList;
     }
 
     public ExerciseResponseDto getById(Long id) {
-        Exercise exercise = findExerciseOrThrow(id);
+        Exercise exercise = findExerciseById(id);
         return mapExerciseEntityToDto(exercise);
     }
 
@@ -73,10 +73,10 @@ public class ExerciseService {
     public ExerciseResponseDto createCustomExercise(CreateExerciseDto request) {
         validateCreateRequest(request);
 
-        User creator = resolveCreator(request.createdByUserId());
+        User creatorUser = resolveCreator(request.createdByUserId());
         Set<Equipment> equipments = resolveEquipments(request.equipmentIds());
 
-        Exercise exercise = buildCustomExercise(request, creator, equipments);
+        Exercise exercise = buildCustomExercise(request, creatorUser, equipments);
         Exercise savedExercise = exerciseRepository.save(exercise);
 
         addEnvironments(savedExercise, request.environments());
@@ -86,7 +86,7 @@ public class ExerciseService {
         return mapExerciseEntityToDto(updatedExercise);
     }
 
-    // --- Validation & entity lookup ---
+    // --- Helpers ---
 
     private void validateCreateRequest(CreateExerciseDto request) {
         if (request == null) {
@@ -97,7 +97,7 @@ public class ExerciseService {
         }
     }
 
-    private Exercise findExerciseOrThrow(Long id) {
+    private Exercise findExerciseById(Long id) {
         return exerciseRepository.findById(id)
                 .orElseThrow(() -> new IllegalArgumentException("Exercise not found with id: " + id));
     }
@@ -111,34 +111,34 @@ public class ExerciseService {
     }
 
     private Set<Equipment> resolveEquipments(Set<Long> equipmentIds) {
-        Set<Equipment> result = new HashSet<>();
+        Set<Equipment> equipments = new HashSet<>();
         if (equipmentIds == null || equipmentIds.isEmpty()) {
-            return result;
+            return equipments;
         }
 
         List<Equipment> foundEquipments = equipmentRepository.findAllById(equipmentIds);
-        result.addAll(foundEquipments);
+        equipments.addAll(foundEquipments);
 
-        if (result.size() != equipmentIds.size()) {
+        if (equipments.size() != equipmentIds.size()) {
             throw new IllegalArgumentException("One or more equipment IDs are invalid");
         }
 
-        return result;
+        return equipments;
     }
 
-    // --- Entity building & associations ---
+
 
     private Exercise buildCustomExercise(
-            CreateExerciseDto request,
-            User creator,
+            CreateExerciseDto createExerciseDto,
+            User creatorUser,
             Set<Equipment> equipments
     ) {
         Exercise exercise = new Exercise();
-        exercise.setName(request.name().trim());
-        exercise.setDescription(request.description());
+        exercise.setName(createExerciseDto.name().trim());
+        exercise.setDescription(createExerciseDto.description());
         exercise.setCustom(true);
-        exercise.setUnilateral(request.unilateral());
-        exercise.setCreatedByUser(creator);
+        exercise.setUnilateral(createExerciseDto.unilateral());
+        exercise.setCreatedByUser(creatorUser);
         exercise.setEquipments(equipments);
         return exercise;
     }
@@ -152,10 +152,10 @@ public class ExerciseService {
             if (env == null) {
                 continue;
             }
-            ExerciseEnvironment.ExerciseEnvironmentId envId =
+            ExerciseEnvironment.ExerciseEnvironmentId environmentId =
                     new ExerciseEnvironment.ExerciseEnvironmentId(exercise.getId(), env);
-            ExerciseEnvironment exEnv = new ExerciseEnvironment(envId, exercise);
-            exercise.getEnvironments().add(exEnv);
+            ExerciseEnvironment exerciseEnvironment = new ExerciseEnvironment(environmentId, exercise);
+            exercise.getEnvironments().add(exerciseEnvironment);
         }
     }
 
@@ -168,25 +168,24 @@ public class ExerciseService {
             if (input == null) {
                 continue;
             }
-            MuscleGroup muscle = muscleGroupRepository.findById(input.muscleGroupId())
+            MuscleGroup muscleGroup = muscleGroupRepository.findById(input.muscleGroupId())
                     .orElseThrow(() -> new IllegalArgumentException(
                             "Muscle group not found with id: " + input.muscleGroupId()
                     ));
 
-            ExerciseMuscle.ExerciseMuscleId muscleId =
-                    new ExerciseMuscle.ExerciseMuscleId(exercise.getId(), muscle.getId());
-            ExerciseMuscle exMuscle = new ExerciseMuscle(
-                    muscleId,
+            ExerciseMuscle.ExerciseMuscleId exerciseMuscleId =
+                    new ExerciseMuscle.ExerciseMuscleId(exercise.getId(), muscleGroup.getId());
+            ExerciseMuscle exerciseMuscle = new ExerciseMuscle(
+                    exerciseMuscleId,
                     exercise,
-                    muscle,
+                    muscleGroup,
                     input.role(),
                     input.contributionPct()
             );
-            exercise.getMuscles().add(exMuscle);
+            exercise.getMuscles().add(exerciseMuscle);
         }
     }
 
-    // --- Filtering helpers ---
 
     private boolean matchesEnvironment(Exercise exercise, WorkoutEnvironment environment) {
         if (exercise.getEnvironments() == null) {
@@ -224,12 +223,12 @@ public class ExerciseService {
         return false;
     }
 
-    // --- DTO mapping ---
+    // --- Mapping ---
 
     private ExerciseResponseDto mapExerciseEntityToDto(Exercise exercise) {
         Set<WorkoutEnvironment> environments = extractEnvironments(exercise);
         Set<String> equipmentCodes = extractEquipmentCodes(exercise);
-        List<ExerciseMuscleResponseDto> muscles = extractMuscles(exercise);
+        List<ExerciseMuscleResponseDto> exerciseMuscles = extractMuscles(exercise);
 
         return new ExerciseResponseDto(
                 exercise.getId(),
@@ -239,7 +238,7 @@ public class ExerciseService {
                 exercise.getUnilateral(),
                 environments,
                 equipmentCodes,
-                muscles
+                exerciseMuscles
         );
     }
 
@@ -270,16 +269,16 @@ public class ExerciseService {
     }
 
     private List<ExerciseMuscleResponseDto> extractMuscles(Exercise exercise) {
-        List<ExerciseMuscleResponseDto> muscles = new ArrayList<>();
+        List<ExerciseMuscleResponseDto> exerciseMuscles = new ArrayList<>();
         if (exercise.getMuscles() == null) {
-            return muscles;
+            return exerciseMuscles;
         }
         for (ExerciseMuscle muscle : exercise.getMuscles()) {
             if (muscle == null || muscle.getMuscleGroup() == null) {
                 continue;
             }
             MuscleGroup group = muscle.getMuscleGroup();
-            muscles.add(new ExerciseMuscleResponseDto(
+            exerciseMuscles.add(new ExerciseMuscleResponseDto(
                     group.getId(),
                     group.getCode(),
                     group.getName(),
@@ -287,6 +286,6 @@ public class ExerciseService {
                     muscle.getContributionPct()
             ));
         }
-        return muscles;
+        return exerciseMuscles;
     }
 }
