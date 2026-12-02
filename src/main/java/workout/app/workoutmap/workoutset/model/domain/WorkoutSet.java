@@ -16,7 +16,7 @@ import org.hibernate.annotations.OnDeleteAction;
 
 @Getter
 @Setter
-@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@NoArgsConstructor
 @AllArgsConstructor
 
 @Entity

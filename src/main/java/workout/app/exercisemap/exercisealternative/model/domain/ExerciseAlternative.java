@@ -9,7 +9,7 @@ import java.io.Serializable;
 @Getter 
 @Setter
 @AllArgsConstructor
-@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@NoArgsConstructor
 
 @Entity 
 @Table (name = "exercise_alternatives")

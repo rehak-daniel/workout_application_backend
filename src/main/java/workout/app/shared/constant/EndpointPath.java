@@ -24,7 +24,7 @@ public class EndpointPath {
     public static class Exercise {
         public static final String BASE = BASE_PATH + "/exercises";
         public static final String BY_ID = BASE + "/{id}";
-        public static final String ALTERNATIVES = BY_ID + "/alternatives";
+        public static final String ALTERNATIVES = BY_ID + "/alternatives"; //TODO
     }
 
     public static class WorkoutPlan {
@@ -33,10 +33,15 @@ public class EndpointPath {
     }
 
     public static class WorkoutSession {
-        
+        public static final String BASE = BASE_PATH + "/workout-sessions"; 
+        public static final String BY_ID = BASE + "/{id}"; 
+        public static final String SWITCH_ENVIRONMENT = BY_ID + "/switch-environment"; 
+        public static final String COMPLETE = BY_ID + "/complete"; 
+        public static final String SETS = BY_ID + "/sets"; 
     }
 
     public static class WorkoutSet {
-        
+        public static final String BASE = BASE_PATH + "/workout-sets"; 
+        public static final String BY_ID = BASE + "/{setId}"; 
     }
 }
